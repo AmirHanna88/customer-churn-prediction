@@ -1,0 +1,90 @@
+{
+  "best_model": "Gradient Boosting",
+  "selection_rule": "highest mean CV ROC-AUC on the training split",
+  "n_train": 5625,
+  "n_test": 1407,
+  "churn_rate_train": 0.2657777777777778,
+  "test": {
+    "accuracy": 0.7960199004975125,
+    "precision": 0.6407766990291263,
+    "recall": 0.5294117647058824,
+    "f1": 0.5797950219619327,
+    "roc_auc": 0.8385989615418462
+  },
+  "cv_table": [
+    {
+      "model": "Gradient Boosting",
+      "cv_roc_auc": 0.8472,
+      "cv_f1": 0.5783,
+      "test_accuracy": 0.796,
+      "test_precision": 0.6408,
+      "test_recall": 0.5294,
+      "test_f1": 0.5798,
+      "test_roc_auc": 0.8386
+    },
+    {
+      "model": "Logistic Regression",
+      "cv_roc_auc": 0.8461,
+      "cv_f1": 0.5953,
+      "test_accuracy": 0.8038,
+      "test_precision": 0.6485,
+      "test_recall": 0.5722,
+      "test_f1": 0.608,
+      "test_roc_auc": 0.8359
+    },
+    {
+      "model": "Random Forest",
+      "cv_roc_auc": 0.8266,
+      "cv_f1": 0.5591,
+      "test_accuracy": 0.7903,
+      "test_precision": 0.6357,
+      "test_recall": 0.4947,
+      "test_f1": 0.5564,
+      "test_roc_auc": 0.8128
+    },
+    {
+      "model": "Decision Tree",
+      "cv_roc_auc": 0.8251,
+      "cv_f1": 0.5628,
+      "test_accuracy": 0.7903,
+      "test_precision": 0.6165,
+      "test_recall": 0.5588,
+      "test_f1": 0.5863,
+      "test_roc_auc": 0.8232
+    },
+    {
+      "model": "KNN",
+      "cv_roc_auc": 0.8221,
+      "cv_f1": 0.5841,
+      "test_accuracy": 0.7733,
+      "test_precision": 0.5741,
+      "test_recall": 0.5695,
+      "test_f1": 0.5718,
+      "test_roc_auc": 0.816
+    }
+  ],
+  "tuned_params": {
+    "Logistic Regression": {
+      "params": {
+        "clf__C": 10
+      },
+      "cv_roc_auc": 0.8462720772227037
+    },
+    "Random Forest": {
+      "params": {
+        "clf__max_depth": 8,
+        "clf__min_samples_leaf": 3,
+        "clf__n_estimators": 300
+      },
+      "cv_roc_auc": 0.8487938001571015
+    },
+    "Gradient Boosting": {
+      "params": {
+        "clf__learning_rate": 0.1,
+        "clf__max_depth": 3,
+        "clf__n_estimators": 150
+      },
+      "cv_roc_auc": 0.8458157538850244
+    }
+  }
+}
